@@ -12,7 +12,6 @@ namespace BeinHazmanimFinderAPI.Models
         public string Name { get; set; } = string.Empty;
 
         [Required]
-        [StringLength(30)]
         public AccommodationsTypes AccommodationType { get; set; } = AccommodationsTypes.Default;
 
         [Required]
@@ -24,7 +23,6 @@ namespace BeinHazmanimFinderAPI.Models
         public string Area { get; set; } = string.Empty;
 
         [Required]
-        [StringLength(50)]
         public KashrutAuthorities kashrutAuthority { get; set; } = KashrutAuthorities.Default;
 
         [Required]

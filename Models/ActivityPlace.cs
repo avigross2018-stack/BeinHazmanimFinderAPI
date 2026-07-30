@@ -13,7 +13,6 @@ namespace BeinHazmanimFinderAPI.Models
         public string Name { get; set; } = string.Empty;
 
         [Required]
-        [StringLength(35)]
         public Categories Category {get;set;} = Categories.Default;
 
         [Required]
@@ -25,7 +24,6 @@ namespace BeinHazmanimFinderAPI.Models
         public string Area { get; set; } = string.Empty;
 
         [Required]
-        [StringLength(30)]
         public TargetsAudiences TargetAudience {get;set;} = TargetsAudiences.Default;
 
         [Required]
@@ -45,7 +43,6 @@ namespace BeinHazmanimFinderAPI.Models
         [Required]
         public bool RequiresKashrut {get;set;} = false;
 
-        [StringLength(50)]
         public KashrutAuthorities? KashrutAuthority {get;set;}
     }
 }
